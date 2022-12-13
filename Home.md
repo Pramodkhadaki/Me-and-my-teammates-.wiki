@@ -1,9 +1,7 @@
 # About my teammates 
 |SL.no|Name|Address|Hobbies|Photo|
 |-----|----|-------|-------|-------|
-|1|Pramod Khadaki|kle boys hostel|Playing outdoor games|
-
-![IMG-20221213-WA0003](https://user-images.githubusercontent.com/120178200/207364857-45f7c122-bc5c-469e-aa44-54bb9d494d13.jpg)
+|1|Pramod Khadaki|kle boys hostel|Playing outdoor games|<img src="https://user-images.githubusercontent.com/120178200/207364857-45f7c122-bc5c-469e-aa44-54bb9d494d13.jpg?w=2000" height="100" width="100"/>
 
 |2|Prabhayya S Muttagi|Stanza living,belgavi|Playing Cricket|
 
