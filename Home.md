@@ -1,0 +1,16 @@
+# About my teammates 
+|SL.no|Name|Address|Hobbies|Photo|
+|-----|----|-------|-------|-------|
+|1|Pramod Khadaki|kle boys hostel|Playing outdoor games|
+
+![IMG-20221213-WA0003](https://user-images.githubusercontent.com/120178200/207364857-45f7c122-bc5c-469e-aa44-54bb9d494d13.jpg)
+
+|2|Prabhayya S Muttagi|Stanza living,belgavi|Playing Cricket|
+
+![IMG-20221213-WA0002](https://user-images.githubusercontent.com/120178200/207365424-61bc5258-ba31-4621-830a-9fbcd22960e9.jpg)
+
+|3|Pavan S N|Y.S colony,dharwad|Singing|
+![IMG-20221213-WA0001](https://user-images.githubusercontent.com/120178200/207366277-ca2e5985-2960-46a4-9bc3-d3d9fc3dc155.jpg)
+|4|Vaibhav N M|Maruthi Galli Kakati, Belgaum|
+![IMG-20221213-WA0004](https://user-images.githubusercontent.com/120178200/207366749-3635ebfe-7e57-4b12-bf7a-e9402e550c39.jpg)
+
